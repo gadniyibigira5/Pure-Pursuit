@@ -1,0 +1,23 @@
+# Compiled files
+*.class
+
+# Build directories
+dist/
+installer/
+runtime/
+
+# Extra files
+fonts/
+elegant.java
+run.bat
+TestCamera.java
+database.txt
+*.txt
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
