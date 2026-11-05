@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="images/Pure%20Pursuit%20School%20Dashboard.png"
+       alt="Pure Pursuit Dashboard Preview"
+       width="100%">
+</p>
 \# 🎓 Student Management System
 
 
