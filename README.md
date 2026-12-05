@@ -6,9 +6,9 @@
   <strong>Organizing student information. Simplifying school administration.</strong>
 </p>
 
-<p align="center">
+<!-- <p align="center">
   <img src="images/Pure%20Pursuit%20School%20Dashboard.png" alt="Pure Pursuit School Management System Dashboard Preview" width="100%">
-</p>
+</p> -->
 
 <p align="center">
   <img src="https://img.shields.io/badge/Java-21-orange?style=for-the-badge&logo=openjdk&logoColor=white">
